@@ -3,7 +3,6 @@ import { useEffect, useState } from 'react';
 import Swal from 'sweetalert2';
 import './classes.css';
 import { showCreateClassModal, showEditClassModal } from '@/components/modals/classes';
-import Navbar from '@/components/navbar/Navbar';
 import { getClasses, createClass, updateClass, deleteClass } from '@/services/classes';
 
 /**
@@ -89,7 +88,6 @@ export default function Classes() {
 
   return (
     <main className="page">
-      <Navbar/>
       <div className="container">
         <div className="header">
           <h2>Gestão de Turmas</h2>

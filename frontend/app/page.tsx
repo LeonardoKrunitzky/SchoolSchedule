@@ -6,7 +6,6 @@ import './home.css';
 export default function Home() {
   return (
     <main className="container">
-      <Navbar />
       <div className="content">
         <h1>Sistema de Cronograma</h1>
         <p>Organize e gerencie o quadro de usuários e professores de forma simples e eficiente.</p>

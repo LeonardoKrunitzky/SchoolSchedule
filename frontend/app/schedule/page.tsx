@@ -2,7 +2,6 @@
 
 import React, { useState, useEffect } from "react";
 import "./schedule.css";
-import Navbar from "@/components/navbar/Navbar";
 import { getUsers } from "@/services/users";
 import jsPDF from "jspdf";
 import autoTable from "jspdf-autotable";
@@ -412,7 +411,6 @@ export default function Schedule() {
 
   return (
     <div className="app-wrapper">
-      <Navbar />
       <div className="layout-wrapper">
         <main className="gantt-main">
           <div className="top-bar">

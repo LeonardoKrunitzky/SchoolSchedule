@@ -1,10 +1,17 @@
+'use client';
+
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import './Navbar.css';
 import { AiFillHome } from 'react-icons/ai';
 import { FaUser, FaUsers } from 'react-icons/fa';
 import { MdCalendarToday } from 'react-icons/md';
 
 export default function Navbar() {
+  const pathname = usePathname();
+
+  if (pathname === '/login') return null;
+
   return (
     <nav className="navbar">
       <div className="brand">Cronograma Escolar</div>

@@ -3,7 +3,6 @@ import { useEffect, useState } from 'react';
 import Swal from 'sweetalert2';
 import './users.css';
 import { showCreateUserModal, showEditUserModal } from '@/components/modals/users';
-import Navbar from '@/components/navbar/Navbar';
 import { getUsers, getRoles, createUser, updateUser, toggleUserStatus } from '@/services/users';
 
 export default function Users() {
@@ -66,7 +65,6 @@ export default function Users() {
 
   return (
     <main className="page">
-      <Navbar />
       <div className="container">
         <div className="header">
           <h2>Gestão de Professores</h2>
